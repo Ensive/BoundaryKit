@@ -4,10 +4,10 @@ BoundaryKit checks what a Python agent’s file-reading tool returns when called
 
 ## Install and try the suite
 
-Use Python 3.12 or newer on Linux or macOS. In your project's virtual environment, install from a BoundaryKit checkout and run the reference reader.
+Use Python 3.12 or newer on Linux or macOS. In your project's virtual environment, install from the repository and run the reference reader.
 
 ```sh
-python -m pip install /path/to/BoundaryKit
+python -m pip install git+https://github.com/Ensive/BoundaryKit.git@pilot-1
 python -m pytest --pyargs boundarykit_tests --boundary-adapter=boundarykit.demo:ReaderAdapter
 ```
 
